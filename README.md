@@ -1,1 +1,1 @@
-Making the news feed card dynamic by providing a condition where imageUrl != null so the image only appears when the post actually has one. This makes the card dynamic, because it shows just the text when there's no image.
+Making the newsfeed card dynamic by providing a condition where imageUrl != null so the image only appears when the post actually has one. This makes the card dynamic, because it shows just the text when there's no image.
