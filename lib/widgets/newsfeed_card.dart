@@ -81,7 +81,7 @@ class NewsFeedCard extends StatelessWidget {
             CustomText(text: text),
             SizedBox(height: 10.h),
             // Enhancement 1: Image widget for the post image,
-            // shown only when the post has one.
+            // Shown only when the post has one.
             if (imageAsset != null)
               ClipRRect(
                 borderRadius: BorderRadius.circular(8.r),

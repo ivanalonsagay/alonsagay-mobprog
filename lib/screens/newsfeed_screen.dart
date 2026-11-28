@@ -33,7 +33,7 @@ class NewsFeedScreen extends StatefulWidget {
 class _NewsFeedScreenState extends State<NewsFeedScreen> {
   final List<Post> _posts = [
     Post(
-      authorName: 'Mark Kieth',
+      authorName: 'Mark Ivan',
       date: 'October 26',
       text: 'Hej!',
       likes: 100,
